@@ -1,0 +1,17 @@
+sources:
+  - id: fed-speeches
+    name: Federal Reserve Speeches
+    type: rss
+    url: https://www.federalreserve.gov/feeds/speeches.xml
+    language: en
+    category: central_bank
+    weight: 1.0
+    enabled: true
+  - id: eia-today
+    name: EIA Today in Energy
+    type: rss
+    url: https://www.eia.gov/rss/todayinenergy.xml
+    language: en
+    category: commodity
+    weight: 0.8
+    enabled: true
